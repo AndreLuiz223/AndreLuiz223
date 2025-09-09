@@ -32,7 +32,7 @@
 ## 📫 Conecte-se comigo
 - [LinkedIn](https://www.linkedin.com/in/andré-luiz-b920b328a)  
 - [GitHub](https://github.com/AndreLuiz223)  
-- ✉️ E-mail: aluizcampos2012@bol.com.br  
+- ✉ E-mail: aluizcampos2012@bol.com.br  
 
 ---
 
